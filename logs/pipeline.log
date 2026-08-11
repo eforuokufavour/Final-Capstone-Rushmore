@@ -1,0 +1,41 @@
+2026-08-06 00:32:17,900 | INFO | Starting database population.
+2026-08-06 00:32:18,012 | CRITICAL | Database connection could not be established.
+2026-08-06 00:38:00,074 | INFO | Starting database population.
+2026-08-06 00:38:00,138 | CRITICAL | Database connection could not be established.
+2026-08-06 00:38:51,522 | INFO | Starting database population.
+2026-08-06 00:38:51,573 | CRITICAL | Database connection could not be established.
+2026-08-06 00:55:22,915 | INFO | Starting database population.
+2026-08-06 00:55:23,617 | CRITICAL | Database connection could not be established.
+2026-08-06 00:59:58,303 | INFO | Starting database population.
+2026-08-06 00:59:58,599 | CRITICAL | Database connection could not be established.
+2026-08-06 21:23:00,117 | INFO | Starting database population.
+2026-08-06 21:23:00,400 | CRITICAL | Database connection could not be established.
+2026-08-06 22:04:22,183 | INFO | Starting database population.
+2026-08-06 22:04:22,476 | CRITICAL | Database connection could not be established.
+2026-08-06 22:04:22,672 | CRITICAL | Raw connection error: connection to server at "rushmoredb.postgres.database.azure.com" (20.63.58.103), port 5432 failed: FATAL:  database "rushmoredb" does not exist
+
+2026-08-06 23:56:37,077 | INFO | Starting database population.
+2026-08-06 23:56:37,413 | CRITICAL | Database connection could not be established.
+2026-08-06 23:56:37,609 | CRITICAL | Raw connection error: connection to server at "rushmoredb.postgres.database.azure.com" (20.63.58.103), port 5432 failed: FATAL:  database "rushmoredb" does not exist
+
+2026-08-07 00:06:24,998 | INFO | Starting database population.
+2026-08-07 00:06:25,267 | CRITICAL | Database connection could not be established.
+2026-08-07 00:06:25,468 | CRITICAL | Raw connection error: connection to server at "rushmoredb.postgres.database.azure.com" (20.63.58.103), port 5432 failed: FATAL:  database "rushmoredb" does not exist
+
+2026-08-07 19:21:31,719 | INFO | Starting database population.
+2026-08-07 19:21:32,051 | CRITICAL | Database connection could not be established.
+2026-08-07 19:21:32,247 | CRITICAL | Raw connection error: connection to server at "rushmoredb.postgres.database.azure.com" (20.63.58.103), port 5432 failed: FATAL:  database "rushmoredb" does not exist
+
+2026-08-07 21:48:35,428 | INFO | Starting database population.
+2026-08-07 21:48:35,767 | INFO | Truncating existing tables...
+2026-08-07 21:48:35,825 | INFO | Tables truncated successfully.
+2026-08-07 21:48:35,826 | INFO | Generating fake data...
+2026-08-07 21:48:36,255 | INFO | Generated 5 stores, 2000 customers, 45 ingredients, 27 menu items, 5000 orders and 14951 order items.
+2026-08-07 21:48:36,287 | INFO | Stores inserted successfully in 0.03 seconds.
+2026-08-07 21:48:36,475 | INFO | Customers inserted successfully in 0.19 seconds.
+2026-08-07 21:48:36,509 | INFO | Ingredients inserted successfully in 0.03 seconds.
+2026-08-07 21:48:36,536 | INFO | Menu Items inserted successfully in 0.03 seconds.
+2026-08-07 21:48:36,971 | INFO | Orders inserted successfully in 0.43 seconds.
+2026-08-07 21:48:37,924 | INFO | Order Items inserted successfully in 0.95 seconds.
+2026-08-07 21:48:37,957 | INFO | Database population completed successfully.
+2026-08-07 21:48:37,960 | INFO | Database connection closed.
